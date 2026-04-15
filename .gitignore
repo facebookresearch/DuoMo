@@ -1,0 +1,20 @@
+__pycache__
+.vscode
+.env
+logs
+/data/body_models
+/data/checkpoints
+/data/third_party
+/data/wheels
+/data/processed
+/data/processed_complete
+/data/*.sh
+/third_party
+
+# jupyter notebook
+/*.ipynb
+
+# extra experimental files
+*.tar
+*.ply
+results/*

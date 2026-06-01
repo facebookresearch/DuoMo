@@ -1,0 +1,6 @@
+# --- The Model Inference Parameters ---
+model:
+  steps: 200
+  cs_guidance: 100
+  ws_guidance: [1.0, 400, 600]
+  include_smpl: True

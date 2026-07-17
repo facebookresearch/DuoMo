@@ -2,7 +2,7 @@
 --extra-index-url https://download.pytorch.org/whl/cu128
 
 # 1. Core PyTorch Ecosystem (Locked together)
-torch==2.8.0
+torch==2.13.0
 torchvision==0.23.0
 
 # 2. Deep Learning & Vision Models
